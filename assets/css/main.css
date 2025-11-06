@@ -1,0 +1,204 @@
+*{
+        padding: 0%;
+        margin: 0%;
+    }
+
+.head{
+    font-family:'Courier New', Courier, monospace;
+    height: 90px;
+    width: auto;
+    background-color: rgb(2, 3, 129);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center
+
+}
+.head h1{
+    color: white;
+}
+.navbar{
+    font-family:'Courier New', Courier, monospace;
+    height: 50px;
+    width: auto;
+    background-color: rgb(2, 3, 129);
+    border-top: 1px solid rgba(22, 206, 206, 0.733);
+    font-weight: bold;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+    
+}
+li{
+    display: inline-block;
+    /* margin-left: 50px; */
+    padding: 10px 20px;
+    
+}
+
+li:hover{
+    background-color: rgba(22, 206, 206, 0.733);
+    padding: 15px;
+    
+}
+
+
+.hero h1{
+    color: rgb(1, 9, 33);
+     font-family:'Courier New', Courier, monospace;
+     font-size: 50px;
+     padding-top: 40px;
+     padding-left: 50px;
+     /* background-color: rgba(2, 3, 206, 0.233); */
+    
+}
+.hero p{
+        color:rgb(1, 9, 33);
+        font-family:'Courier New', Courier, monospace;
+        font-size: 30px;
+        margin-top: 10px;
+        padding-top: 70px;
+        padding-left: 50px;
+        font-weight: bold;
+        height: 200px;
+        width: 600px;
+        /* border: 1px solid; */
+        /* background-color: rgba(2, 3, 206, 0.233);
+        border-radius: 30px; */
+
+}
+.button1{
+    background-color: rgb(2, 3, 129);
+    color: white;
+    height: 60px;
+    width: 280px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    margin-left: 900px;
+    box-shadow: 10px 10px 5px 2px lightblue;
+    opacity: 0.8;   
+}
+.button2{
+    background-color: rgb(2, 3, 129);
+    height: 60px;
+    width: 280px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    box-shadow: 10px 10px 5px 2px lightblue;
+    opacity: 0.8;
+
+    }
+
+    .bdiv{
+        padding-left: 50px;
+    }
+
+/* Program page css */
+
+      .head-pro h1
+    {
+        /* color: rgba(22, 206, 206, 0.733); */
+        color: white;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 50px;
+        padding-top: 50px;
+        padding-left: 50px;
+    }
+    .head-pro p{
+        color: white;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 25px;
+        font-weight: bold;
+        padding-left: 50px;
+        padding-top: 50px;
+    }
+
+    .navbar-pro{
+    font-family:'Courier New', Courier, monospace;
+    height: 80px;
+    width: auto;
+    background-color: rgb(2, 3, 129);
+    border-top: 1px solid rgba(22, 206, 206, 0.733);
+    font-weight: bold;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+    
+    
+}
+li{
+    display: inline-block;
+    margin-left: 50px;
+    
+}
+
+li:hover{
+    background-color: rgba(22, 206, 206, 0.733);
+    border-radius: 20px;
+    
+}
+img{
+    float:left;
+    height: 80px;
+}
+
+/* admission page work */
+
+     .head-color-blue h1
+    {
+        
+        color: rgb(2, 3, 129);
+       
+    }
+    .head-color-blue p{
+        color: rgb(2, 3, 129);
+    }
+
+    /* student page work */
+
+.divin input{
+    border-radius: 20px;
+    color: rgb(2, 3, 129);
+    padding: 10px;
+    margin-top: 80px;
+    margin-left: 50px;
+    border: none;
+}
+
+.submit{
+    padding:10px 20px;
+    border-radius: 10px;
+    display: block;
+    margin-left: 60px;
+    margin-top: 20px;
+    background-color: rgb(2, 3, 129);
+    color: white;
+    border: none;
+}
+
+/* about us page no need.. :) */
